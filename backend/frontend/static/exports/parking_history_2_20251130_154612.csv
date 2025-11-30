@@ -1,0 +1,4 @@
+Reservation ID,Lot Name,Spot Number,Parking Timestamp,Leaving Timestamp,Cost,Status
+3,Test Lot,1,2025-11-30 15:31:35,,0.00,active
+1,Test Lot,1,2025-11-25 15:28:42,2025-11-25 17:28:42,10.00,completed
+2,Test Lot,1,2025-10-26 15:28:42,2025-10-26 18:28:42,15.00,completed
